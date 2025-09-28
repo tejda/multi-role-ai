@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+
+# Environment variables
+.env
+
+# Databases / Logs
+history.db
+*.sqlite
+*.log
+
+# Exported files
+data/exported/

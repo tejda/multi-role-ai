@@ -1,0 +1,74 @@
+[
+  {
+    "id": "admin_1",
+    "persona": "Administrative Support",
+    "title": "Summarize manager emails",
+    "prompt": "Summarize emails from {{manager}} from the last week."
+  },
+  {
+    "id": "admin_2",
+    "persona": "Administrative Support",
+    "title": "Create a travel budget tracker",
+    "prompt": "Create a budget tracker for business travel with columns: date, expense type, vendor, and description."
+  },
+  {
+    "id": "exec_1",
+    "persona": "Executive",
+    "title": "Board meeting email",
+    "prompt": "Draft an email confirming I will attend the board meeting and request 15 minutes to discuss {{topic}}."
+  },
+  {
+    "id": "exec_2",
+    "persona": "Executive",
+    "title": "Tech trend summary",
+    "prompt": "Summarize the top 5 emerging technology trends in the {{industry}} sector for the next 3 years."
+  },
+  {
+    "id": "hr_1",
+    "persona": "Human Resources",
+    "title": "Job description",
+    "prompt": "Write a job description for a {{role}} requiring {{years}} years of experience with skills in {{skills}}."
+  },
+  {
+    "id": "hr_2",
+    "persona": "Human Resources",
+    "title": "Employee survey",
+    "prompt": "Draft an employee satisfaction survey with questions about workload, career growth, and work-life balance."
+  },
+  {
+    "id": "marketing_1",
+    "persona": "Marketing",
+    "title": "Campaign slogans",
+    "prompt": "Generate three creative slogans for a new marketing campaign emphasizing reliability and innovation."
+  },
+  {
+    "id": "marketing_2",
+    "persona": "Marketing",
+    "title": "Nurture sequence",
+    "prompt": "Create a 5-step nurture email sequence for prospective customers using information from {{product_faq}}."
+  },
+  {
+    "id": "pm_1",
+    "persona": "Project Management",
+    "title": "UAT test cases",
+    "prompt": "Create a table with 10 user acceptance tests (UAT) for a website registration form."
+  },
+  {
+    "id": "pm_2",
+    "persona": "Project Management",
+    "title": "Weekly project status",
+    "prompt": "Write a concise weekly status update highlighting completed tasks, blockers, and next steps."
+  },
+  {
+    "id": "cs_1",
+    "persona": "Customer Service",
+    "title": "Handle complaint",
+    "prompt": "Draft a polite and empathetic email response to a customer complaint about delayed shipping."
+  },
+  {
+    "id": "cs_2",
+    "persona": "Customer Service",
+    "title": "FAQ article",
+    "prompt": "Write a step-by-step FAQ article on how to reset a password for the company website."
+  }
+]
